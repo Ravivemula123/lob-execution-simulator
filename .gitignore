@@ -17,3 +17,16 @@ venv/
 
 # IDE
 .vscode/
+
+
+# Ruff cache
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
