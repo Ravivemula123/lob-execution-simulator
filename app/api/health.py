@@ -1,4 +1,3 @@
-
 from fastapi import APIRouter
 
 router = APIRouter()
@@ -6,7 +5,4 @@ router = APIRouter()
 
 @router.get("/health", tags=["Health"])
 async def health_check():
-    return {
-        "status": "healthy",
-        "message": "LOB Execution Simulator API is running"
-    }
+    return {"status": "healthy", "message": "LOB Execution Simulator API is running"}

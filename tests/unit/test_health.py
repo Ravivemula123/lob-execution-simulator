@@ -11,7 +11,7 @@ def test_health_check():
     assert response.status_code == 200
     assert response.json() == {
         "status": "healthy",
-        "message": "LOB Execution Simulator API is running"
+        "message": "LOB Execution Simulator API is running",
     }
 
 
@@ -19,6 +19,4 @@ def test_root_endpoint():
     response = client.get("/")
 
     assert response.status_code == 200
-    assert response.json() == {
-        "message": "Welcome to LOB Execution Simulator"
-    }
+    assert response.json() == {"message": "Welcome to LOB Execution Simulator"}
