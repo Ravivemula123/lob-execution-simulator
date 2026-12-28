@@ -1,0 +1,38 @@
+
+[project]
+name = "lob-execution-simulator"
+version = "0.1.0"
+description = "Limit Order Book Microstructure and Optimal Execution Simulator"
+authors = [
+    { name = "Project Team" }
+]
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115.0,<1.0.0",
+    "uvicorn[standard]>=0.34.0,<1.0.0",
+    "pydantic-settings>=2.7.0,<3.0.0",
+    "sqlalchemy>=2.0.0,<3.0.0",
+    "psycopg[binary]>=3.2.0,<4.0.0",
+    "redis>=5.2.0,<6.0.0"
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0,<9.0.0",
+    "httpx>=0.28.0,<1.0.0",
+    "ruff>=0.9.0,<1.0.0"
+]
+
+[tool.poetry]
+packages = [
+    { include = "app" }
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
