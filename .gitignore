@@ -1,32 +1,94 @@
-# Python cache
+# =====================================
+# Python
+# =====================================
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+.Python
 
-# Virtual environment
+# =====================================
+# Virtual Environments
+# =====================================
 .venv/
 venv/
+env/
+ENV/
 
-# Test cache
-.pytest_cache/
-
-# Environment variables
+# =====================================
+# Environment Variables and Secrets
+# =====================================
 .env
 .env.*
 !.env.example
 
-# IDE
-.vscode/
-
-
-# Ruff cache
+# =====================================
+# Testing and Coverage
+# =====================================
+.pytest_cache/
 .ruff_cache/
-
-# Coverage
 .coverage
+.coverage.*
 htmlcov/
+.tox/
+.nox/
 
-# Build artifacts
-dist/
+# =====================================
+# Build and Distribution
+# =====================================
 build/
+dist/
 *.egg-info/
+.eggs/
+wheels/
+
+# =====================================
+# IDE and Editors
+# =====================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =====================================
+# Logs
+# =====================================
+*.log
+logs/
+
+# =====================================
+# Operating System
+# =====================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =====================================
+# Jupyter Notebook
+# =====================================
+.ipynb_checkpoints/
+
+# =====================================
+# Temporary Files
+# =====================================
+*.tmp
+*.bak
+*.orig
+
+# =====================================
+# Database Local Files
+# =====================================
+*.sqlite
+*.sqlite3
+*.db
+
+# =====================================
+# Docker Local Overrides
+# =====================================
+docker-compose.override.yml
+
+# =====================================
+# Application Cache
+# =====================================
+.cache/
