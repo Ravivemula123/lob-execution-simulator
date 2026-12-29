@@ -42,6 +42,11 @@ jobs:
         run: |
           poetry install --with dev --no-interaction
 
+      - name: Verify Poetry configuration
+        run: |
+          poetry check
+
+
       - name: Run Pytest
         run: |
           poetry run pytest -v
@@ -57,3 +62,4 @@ jobs:
       - name: Verify application import
         run: |
           poetry run python -c "from app.main import app; print('FastAPI application loaded successfully')"
+
