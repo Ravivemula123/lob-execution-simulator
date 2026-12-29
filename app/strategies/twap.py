@@ -15,7 +15,4 @@ def generate_twap_schedule(total_quantity: int, num_slices: int) -> List[int]:
         raise ValueError("num_slices must be greater than 0")
 
     base_size, remainder = divmod(total_quantity, num_slices)
-    return [
-        base_size + (1 if i < remainder else 0)
-        for i in range(num_slices)
-    ]
+    return [base_size + (1 if i < remainder else 0) for i in range(num_slices)]
